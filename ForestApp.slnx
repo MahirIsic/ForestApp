@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="ForestApp.vcxproj" Id="15bb7b93-8e4c-4437-a19a-2984ac553fc5" />
+</Solution>
